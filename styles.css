@@ -1,0 +1,81 @@
+:root {
+  color-scheme: dark;
+  --background: #101d26;
+  --panel: #152b36;
+  --border: #34535e;
+  --text: #edf7fa;
+  --muted: #b0c8d2;
+  --accent: #45e4eb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: var(--text);
+  background: var(--background);
+  line-height: 1.65;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; }
+main { flex: 1; }
+a { color: var(--accent); text-underline-offset: .18em; }
+a:hover { text-decoration-thickness: .14em; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+img { display: block; object-fit: contain; }
+code { overflow-wrap: anywhere; font-size: .94em; color: #c4eff2; }
+h1, h2, h3 { line-height: 1.15; letter-spacing: -.025em; margin: 0 0 .7em; }
+h1 { font-size: clamp(2.45rem, 5vw, 4.45rem); }
+h2 { font-size: clamp(1.45rem, 2.5vw, 2rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1rem; }
+.wrap { width: min(1120px, calc(100% - 3rem)); margin-inline: auto; }
+.site-header { background: #0c2531; border-bottom: 1px solid var(--border); }
+.header-inner, .footer-inner { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem 2rem; padding-block: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .65rem; font-size: 1.45rem; font-weight: 760; letter-spacing: -.035em; color: var(--text); text-decoration: none; }
+nav { display: flex; flex-wrap: wrap; gap: .8rem 1.5rem; }
+nav a { color: var(--muted); font-size: .94rem; text-decoration: none; }
+nav a:hover, nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; }
+.skip-link { position: fixed; left: 1rem; top: -8rem; padding: .7rem 1rem; color: #08232a; background: var(--accent); z-index: 2; }
+.skip-link:focus { top: 1rem; }
+.home { padding-block: clamp(2.5rem, 7vw, 6rem) 3rem; }
+.hero { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 3rem; align-items: center; padding-bottom: clamp(3rem, 6vw, 5rem); }
+.platform { color: var(--accent); font-weight: 650; font-size: .96rem; }
+.lead { color: var(--muted); font-size: clamp(1.1rem, 2vw, 1.25rem); }
+.release-state { color: var(--muted); font-size: .95rem; }
+.button { display: inline-block; padding: .82rem 1.15rem; margin-top: .3rem; background: var(--accent); color: #08232a; border-radius: .6rem; font-weight: 700; text-decoration: none; }
+.button:hover { background: #8ef3f7; }
+.vault-panel { background: linear-gradient(140deg, #183b48, var(--panel)); border: 1px solid #41717a; border-radius: 1.3rem; box-shadow: 0 24px 65px #07101866; overflow: hidden; }
+.vault-heading { display: flex; align-items: center; gap: 1rem; padding: 1.65rem; }
+.vault-heading strong { display: block; font-size: 1.6rem; }
+.vault-heading span { color: var(--muted); font-size: .9rem; }
+.vault-panel dl { margin: 0; }
+.vault-panel dl div { border-top: 1px solid var(--border); padding: 1rem 1.65rem; }
+.vault-panel dt { color: var(--muted); font-size: .85rem; }
+.vault-panel dd { margin: .12rem 0 0; font-weight: 600; }
+.section { margin-bottom: 2.8rem; }
+.feature-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+.feature-grid article { padding: 1.45rem; background: var(--panel); border: 1px solid var(--border); border-radius: .8rem; }
+.feature-grid p, .contact p { margin-bottom: 0; color: var(--muted); }
+.drive-section { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 1rem 3rem; padding: 1.6rem; border: 1px solid var(--border); border-left: 3px solid var(--accent); border-radius: .75rem; }
+.drive-section p { color: var(--muted); }
+.drive-section > div:first-child p { margin-bottom: 0; }
+.legal { width: min(800px, calc(100% - 3rem)); padding-block: 3.5rem 4rem; }
+.legal h1 { font-size: clamp(2.1rem, 5vw, 3.25rem); margin-bottom: .3em; }
+.legal section { margin-top: 2.3rem; }
+.legal h2 { font-size: 1.42rem; margin-bottom: .65em; }
+.legal p, .legal li { max-width: 78ch; overflow-wrap: break-word; }
+.legal .revision { color: var(--muted); font-size: .94rem; }
+.legal ul { padding-left: 1.35rem; }
+.legal li { margin-bottom: .75rem; }
+#google-drive, #retencion, #funciones, #contacto { scroll-margin-top: 1.5rem; }
+.site-footer { border-top: 1px solid var(--border); background: #0c2531; color: var(--muted); }
+.site-footer span { color: var(--text); font-weight: 650; }
+
+@media (max-width: 760px) {
+  .hero, .feature-grid, .drive-section { grid-template-columns: 1fr; }
+  .hero { gap: 2rem; }
+  .header-inner { gap: .7rem 1rem; }
+  .wrap, .legal { width: min(100% - 2rem, 800px); }
+  .legal { padding-top: 2rem; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; }
+}

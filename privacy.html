@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Política de privacidad de ShulKey y sus copias opcionales de Google Drive.">
+  <title>Política de privacidad — ShulKey</title>
+  <link rel="icon" href="brand.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Ir al contenido</a>
+  <header class="site-header"><div class="wrap header-inner"><a class="brand" href="index.html"><img src="brand.png" alt="" width="40" height="40"> ShulKey</a><nav aria-label="Principal"><a href="index.html">Inicio</a><a href="privacy.html" aria-current="page">Privacidad</a><a href="terms.html">Términos</a></nav></div></header>
+  <main id="contenido" class="wrap legal">
+    <h1>Política de privacidad</h1>
+    <p class="revision">Última actualización: 19 de diciembre de 2026.</p>
+    <p class="lead">Esta política describe el tratamiento de datos en la aplicación ShulKey para Windows, su extensión opcional de Chrome y este sitio informativo. El desarrollador del proyecto es <a href="https://github.com/nahuelflores98">nahuelflores98</a>.</p>
+
+    <section><h2>1. Datos en tu equipo</h2>
+      <p>ShulKey permite guardar nombres de servicios, nombres de usuario, correos, contraseñas, direcciones web, notas y otras configuraciones de cuentas que decidas ingresar. Los registros se almacenan en archivos de cofre KDBX cifrados en tu equipo, protegidos por una frase maestra y, si lo configurás, una llave USB. La aplicación los procesa localmente para que puedas consultar, organizar, editar, copiar y rellenar tus cuentas.</p>
+      <p>La aplicación guarda preferencias, configuración de destinos, datos de vinculación con Chrome y estados de las copias en tu equipo. Cuando se desbloquea un cofre, los datos necesarios se procesan temporalmente en memoria. Al elegir una copia local, los archivos cifrados se guardan en los destinos que indiques.</p>
+    </section>
+
+    <section id="google-drive"><h2>2. Conexión opcional con Google Drive</h2>
+      <p>La integración requiere que decidas conectarla en Configuración y autorices ShulKey en el navegador mediante Google OAuth. Solicitamos el permiso <code>https://www.googleapis.com/auth/drive.file</code>, que permite administrar los archivos que la aplicación crea o que se le han habilitado. La conexión prescinde de acceso general al contenido de tu cuenta de Drive, Gmail u otros servicios de Google.</p>
+      <p>Para crear y recuperar copias, ShulKey utiliza el token de autorización que recibe de Google y accede al contenido cifrado y a los metadatos de sus archivos y carpetas, incluidos sus identificadores, nombres, tamaños y sumas de comprobación cuando están disponibles. La aplicación crea y consulta la carpeta ShulKey, sube versiones cifradas de tus cofres y kits de recuperación cifrados si existen, descarga copias para comprobar su integridad o recuperarlas a tu pedido y elimina versiones anteriores según el historial de copias.</p>
+      <p>El cifrado ocurre antes de la subida. Las frases maestras, los archivos de llave USB sin cifrar y los contenidos de tus cuentas en texto legible permanecen en el equipo. Tu inicio de sesión en Google se realiza en el navegador y ShulKey guarda los tokens de acceso y renovación localmente mediante la protección de datos de Windows (DPAPI), vinculada al usuario de Windows.</p>
+      <p>Los datos de Drive se usan exclusivamente para las funciones de copia, verificación, recuperación y mantenimiento de versiones que proporciona ShulKey. El desarrollador carece de acceso a tus archivos y a los tokens que se guardan en tu equipo. La aplicación se comunica con la API de Google desde tu dispositivo, sin un servidor intermediario del desarrollador.</p>
+      <p>ShulKey utiliza los datos recibidos de las API de Google de acuerdo con la <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, incluidas sus restricciones de uso limitado. Los datos de Google se excluyen de venta, publicidad, elaboración de perfiles, entrenamiento de modelos de inteligencia artificial y transferencias a terceros con esas finalidades.</p>
+    </section>
+
+    <section><h2>3. Extensión de Chrome y autotecleo</h2>
+      <p>Si vinculás la extensión, esta comprueba el sitio y los campos del formulario necesarios para mostrar las cuentas correspondientes y rellenar la cuenta que elijas. La extensión se comunica con ShulKey mediante un componente nativo local. El autotecleo de escritorio utiliza los campos de la aplicación de destino para introducir las credenciales que autorices. El sitio o programa destinatario recibe los datos cuando elegís realizar el relleno.</p>
+    </section>
+
+    <section><h2>4. Servicios externos y divulgación</h2>
+      <p>Google aloja las copias que decidas guardar en tu cuenta, conforme a su <a href="https://policies.google.com/privacy?hl=es">política de privacidad</a>. Los archivos cifrados se transfieren directamente a Google Drive mediante HTTPS. ShulKey carece de un servicio de almacenamiento propio al que envíe tus credenciales o los datos de Drive.</p>
+      <p>La comprobación de actualizaciones de ShulKey consulta GitHub y comunica la versión instalada como parte de la solicitud. GitHub recibe información técnica de la conexión, incluida la dirección IP. Este sitio está alojado en GitHub Pages, que registra direcciones IP por motivos de seguridad. El sitio informativo carece de formularios de seguimiento, publicidad y herramientas de analítica añadidas por ShulKey. Los servicios de GitHub se rigen por su <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">declaración de privacidad</a>.</p>
+      <p>Si contactás al proyecto mediante GitHub, los mensajes e información que decidas compartir se tratarán para atender tu consulta y conforme a las condiciones de esa plataforma. Las incidencias públicas son visibles para cualquiera. Para asuntos de privacidad, solicitá un canal reservado antes de comunicar datos personales.</p>
+    </section>
+
+    <section id="retencion"><h2>5. Conservación, eliminación y revocación</h2>
+      <ul>
+        <li>Los cofres y preferencias se conservan localmente mientras el usuario decida utilizarlos. La desinstalación conserva los datos locales. Podés eliminar los cofres, los kits y las copias locales mediante las opciones disponibles y gestionando sus archivos en Windows.</li>
+        <li>ShulKey conserva hasta cinco versiones de cada cofre en Google Drive. Al confirmar una copia posterior a un cambio de frase maestra, retira las versiones anteriores. Los kits cifrados de recuperación se gestionan por separado.</li>
+        <li>Al desconectar Google Drive desde ShulKey, se eliminan la sesión OAuth guardada y las copias pendientes de esa cuenta en el equipo. Los archivos ya subidos permanecen en tu Drive hasta que decidas eliminarlos o la aplicación los retire según el mantenimiento de versiones.</li>
+        <li>Podés eliminar los archivos de ShulKey directamente desde tu Google Drive y retirar el permiso desde <a href="https://myaccount.google.com/connections">las conexiones de tu cuenta de Google</a>. La revocación impide nuevas operaciones autorizadas. Si luego reconectás ShulKey, se vuelven a preparar copias de los cofres locales existentes.</li>
+        <li>Los mensajes de soporte se conservan durante la gestión de la consulta y según las posibilidades de conservación o eliminación de GitHub. Podés plantear una solicitud de eliminación de la información que hayas compartido con el proyecto.</li>
+      </ul>
+    </section>
+
+    <section><h2>6. Seguridad de la información</h2>
+      <p>ShulKey utiliza cofres y kits cifrados, derivación de claves Argon2id para los cofres nuevos, tokens protegidos con DPAPI, autorización OAuth con PKCE y transporte HTTPS para Drive. El sistema comprueba los bytes de las copias remotas al descargarlas antes de confirmarlas. El bloqueo del cofre y la protección con llave USB son configurables.</p>
+      <p>La frase maestra, las llaves y los códigos de recuperación están bajo tu control. El desarrollador carece de mecanismos para recuperar la frase maestra de un cofre o acceder remotamente a su contenido. La seguridad también depende del estado de tu equipo y de las credenciales que elijas.</p>
+    </section>
+
+    <section><h2>7. Derechos y contacto</h2>
+      <p>Podés acceder, rectificar y eliminar los datos que gestionás desde tus cofres, el sistema de archivos y tu cuenta de Google. Para consultas o solicitudes sobre información entregada al proyecto, contactá a <a href="https://github.com/nahuelflores98">nahuelflores98</a> mediante el <a href="https://github.com/nahuelflores98/nahuelflores98.github.io/issues">canal de soporte</a> y solicitá un medio privado si el asunto contiene datos personales. También podés ejercer los derechos que te correspondan ante la autoridad de protección de datos competente.</p>
+    </section>
+
+    <section><h2>8. Cambios en esta política</h2>
+      <p>La política se actualizará al cambiar las funciones o el tratamiento de los datos. Se indicará la fecha de revisión y se comunicará en la aplicación cualquier modificación material del uso de los datos de Google. Las ampliaciones de acceso que requieran permiso se someterán a una nueva autorización del usuario.</p>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap footer-inner"><span>ShulKey</span><nav aria-label="Legal"><a href="index.html">Inicio</a><a href="terms.html">Términos de servicio</a><a href="index.html#contacto">Contacto</a></nav></div></footer>
+</body>
+</html>
